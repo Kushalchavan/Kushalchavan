@@ -33,8 +33,7 @@ Passionate about creating **high-performance, reliable, and production-ready sys
 ## 📫 Contact
 
 📧 **Email:** [kushalchavan2002@gmail.com](mailto:kushalchavan2002@gmail.com)  
-💼 **LinkedIn:** [Kushal Chavan](https://www.linkedin.com/in/kushal-chavan-44350b269/)  
-🌍 **Portfolio:** [Portfolio](https://portfolio-rho-plum-40.vercel.app)  
+💼 **LinkedIn:** [Kushal Chavan](https://www.linkedin.com/in/kushal-chavan-44350b269/)    
 🐦 **Twitter/X:** [@kushalchavan_](https://x.com/kushalchavan_)
 
 ---
